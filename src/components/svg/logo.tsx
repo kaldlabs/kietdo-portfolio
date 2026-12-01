@@ -1,9 +1,11 @@
-import React from "react";
-import { motion } from "framer-motion";
+"use client"
+
+import { motion } from "motion/react"
+import React from "react"
 
 type LogoProps = {
-  className?: string;
-};
+  className?: string
+}
 
 export const Logo: React.FC<LogoProps> = ({ className }) => {
   const containerVariants = {
@@ -13,25 +15,23 @@ export const Logo: React.FC<LogoProps> = ({ className }) => {
         staggerChildren: 0.05,
       },
     },
-  };
+  }
 
   const letterVariants = {
-    initial: { 
+    initial: {
       y: 0,
       scale: 1,
       rotate: 0,
     },
     hover: {
-      scale: [1, 1.2, 1],
+      scale: [1, 1.15, 1],
       y: [0, -3, 0],
-      rotate: [0, -5, 0],
+      rotate: [0, -4, 0],
       transition: {
-        duration: 0.6,
-        ease: [0.6, 0.01, -0.05, 0.95],
-        times: [0, 0.5, 1],
+        duration: 0.5,
       },
     },
-  };
+  }
 
   return (
     <motion.svg
@@ -44,15 +44,16 @@ export const Logo: React.FC<LogoProps> = ({ className }) => {
       variants={containerVariants}
       initial="initial"
       whileHover="hover"
+      aria-label="Kiet Do logo"
     >
       {["K", "A", "L", "D"].map((letter, i) => (
         <motion.text
-          key={i}
-          x={2 + i * 20} // Giảm từ 5 thành 2 để dịch sang trái
+          key={letter}
+          x={2 + i * 20}
           y="28"
-          fontFamily="'Arial', sans-serif"
+          fontFamily="var(--font-plus-jakarta), sans-serif"
           fontSize="24"
-          fontWeight="bold"
+          fontWeight="600"
           letterSpacing="1"
           className="dark:fill-white fill-black"
           variants={letterVariants}
@@ -61,5 +62,5 @@ export const Logo: React.FC<LogoProps> = ({ className }) => {
         </motion.text>
       ))}
     </motion.svg>
-  );
-};
+  )
+}

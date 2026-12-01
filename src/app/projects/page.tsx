@@ -1,9 +1,5 @@
-import { ProjectCardsCarousel } from "./project-list"
+import { redirect } from "next/navigation"
 
-export default function Page() {
-  return (
-    <div className="w-full xl:w-[85%] mx-auto">
-      <ProjectCardsCarousel />
-    </div>
-  )
+export default function ProjectsPage() {
+  redirect("/#works")
 }

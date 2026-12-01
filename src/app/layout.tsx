@@ -4,53 +4,42 @@ import "@/styles/globals.css"
 import { Analytics } from "@vercel/analytics/next"
 import { SpeedInsights } from "@vercel/speed-insights/next"
 import type { Metadata } from "next"
+import { Plus_Jakarta_Sans } from "next/font/google"
 
-import { Exo_2 } from "next/font/google"
-
-const exo2 = Exo_2({
-  subsets: ["latin", "vietnamese", "cyrillic"],
-  weight: ["300", "400", "500", "600", "700", "800", "900"],
-  variable: "--font-exo2",
+const plusJakarta = Plus_Jakarta_Sans({
+  subsets: ["latin", "vietnamese"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-plus-jakarta",
 })
 
 export const metadata: Metadata = {
-  title: "Kiet Do Portfolio",
+  metadataBase: new URL("https://kaldlabs.github.io/kietdo-portfolio/"),
+  title: "Do Ly Anh Kiet (Kiet Do) — AI Engineer Portfolio",
   description:
-    "Explore Kiet Do's portfolio – a skilled Python Developer specializing in data science, machine learning, and backend development. Showcasing innovative projects, Python expertise, and high-performance applications.",
+    "AI Engineer specializing in LLM agents, grounded RAG, degraded-document OCR, and multilingual NLP. First author in IEEE Access (SJR Q1, 2026).",
   keywords: [
-    "Python Developer",
-    "Data Scientist",
-    "Java Engineer",
-    "Kiet Do Portfolio",
-    "Software Development",
+    "Do Ly Anh Kiet",
+    "Kiet Do",
+    "AI Engineer",
+    "LLM Agents",
+    "RAG",
+    "OCR",
+    "VietJobBERT",
+    "IEEE Access",
     "Machine Learning",
-    "Data Engineering",
-    "AI Development",
-    "Backend Technologies",
   ],
   openGraph: {
-    title: "Kiet Do Portfolio",
+    title: "Do Ly Anh Kiet — AI Engineer",
     description:
-      "Discover Kiet Do's expertise in Python Development, Data Science, and Machine Learning. View projects, case studies, and technical skills.",
-    url: "https://dolyanhkiet.id.vn",
+      "Intelligence, Engineered. Ofivi LLM Agent & RAG, VLM OCR pipelines, IEEE Access Q1 research, and applied deep learning.",
+    url: "https://kaldlabs.github.io/kietdo-portfolio/",
     type: "website",
-    // images: [
-    //   {
-    //     url: ".png",
-    //     width: 1200,
-    //     height: 630,
-    //     alt: "Kiet Do Portfolio",
-    //   },
-    // ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kiet Do Portfolio",
+    title: "Do Ly Anh Kiet — AI Engineer",
     description:
-      "Explore Kiet Do's frontend projects and expertise in React, and modern web development.",
-    // images: [
-    //   ".png",
-    // ],
+      "Intelligence, Engineered. LLM agents, grounded RAG, degraded-document OCR, and IEEE Access Q1 NLP research.",
   },
   icons: {
     icon: "/favicon.ico",
@@ -64,9 +53,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body
-        className={`${exo2.variable} antialiased scroll-smooth w-full max-w-dvw overflow-x-hidden`}
-      >
+      <body className={`${plusJakarta.variable} antialiased w-full overflow-x-clip`}>
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
