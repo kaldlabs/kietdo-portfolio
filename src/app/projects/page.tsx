@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation"
+import { StaticRedirect } from "@/components/static-redirect"
 
 export default function ProjectsPage() {
-  redirect("/#works")
+  return <StaticRedirect to="/#works" label="Selected Works" />
 }

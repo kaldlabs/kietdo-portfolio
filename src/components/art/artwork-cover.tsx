@@ -1,4 +1,5 @@
 import type { ProjectItem } from "@/data/cv"
+import { assetPath } from "@/lib/utils"
 import Image from "next/image"
 
 export function ArtworkCover({
@@ -16,7 +17,7 @@ export function ArtworkCover({
         }`}
       >
         <Image
-          src={project.image}
+          src={assetPath(project.image)}
           alt={project.title}
           fill
           sizes={
@@ -45,7 +46,7 @@ export function ArtworkCover({
           <div className="relative rounded-2xl px-6 py-3 transition-transform duration-700 ease-out group-hover:scale-[1.04] dark:bg-white/95 dark:shadow-sm">
             <div className="relative h-12 w-44 sm:h-14 sm:w-52">
               <Image
-                src="/images/mockup/ofivi-logo.png"
+                src={assetPath("/images/mockup/ofivi-logo.png")}
                 alt="Ofivi logo"
                 fill
                 sizes="220px"

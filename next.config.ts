@@ -1,18 +1,17 @@
 import type { NextConfig } from "next"
 
+const isProduction = process.env.NODE_ENV === "production"
+const basePath = isProduction ? "/kietdo-portfolio" : ""
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  experimental: {
-    // reactCompiler: true,
-  },
+  output: "export",
+  basePath: basePath || undefined,
+  trailingSlash: true,
   images: {
-    remotePatterns: [
-      { hostname: "pbs.twimg.com" },
-      { hostname: "yt3.googleusercontent.com" },
-      { hostname: "cdn.prod.website-files.com" },
-      { hostname: "assets.aceternity.com" },
-      { hostname: "images.unsplash.com" },
-    ],
+    unoptimized: true,
+  },
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
   },
 }
 

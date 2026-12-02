@@ -13,7 +13,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kaldlabs.github.io/kietdo-portfolio/"),
+  metadataBase: new URL("https://kaldlabs.github.io"),
   title: "Do Ly Anh Kiet (Kiet Do) — AI Engineer Portfolio",
   description:
     "AI Engineer specializing in LLM agents, grounded RAG, degraded-document OCR, and multilingual NLP. First author in IEEE Access (SJR Q1, 2026).",
@@ -41,10 +41,9 @@ export const metadata: Metadata = {
     description:
       "Intelligence, Engineered. LLM agents, grounded RAG, degraded-document OCR, and IEEE Access Q1 NLP research.",
   },
-  icons: {
-    icon: "/favicon.ico",
-  },
 }
+
+const isVercelDeploy = Boolean(process.env.VERCEL)
 
 export default function RootLayout({
   children,
@@ -61,8 +60,12 @@ export default function RootLayout({
         >
           <LayoutWithHeader>{children}</LayoutWithHeader>
         </ThemeProvider>
-        <Analytics />
-        <SpeedInsights />
+        {isVercelDeploy ? (
+          <>
+            <Analytics />
+            <SpeedInsights />
+          </>
+        ) : null}
       </body>
     </html>
   )

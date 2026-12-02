@@ -140,13 +140,13 @@ export const Header = () => {
           {SECTION_LINKS.map((item) => {
             const href = isHome ? `#${item.id}` : `/#${item.id}`
             return (
-              <a
+              <Link
                 key={item.id}
                 href={href}
                 className="rounded-full px-3.5 py-1.5 text-xs font-medium tracking-wide text-muted-foreground transition-colors duration-200 hover:text-foreground"
               >
                 {item.title}
-              </a>
+              </Link>
             )
           })}
         </nav>
@@ -198,7 +198,7 @@ export const Header = () => {
 
               <div className="flex flex-col gap-1.5 px-6 pt-5 pb-[max(1.75rem,env(safe-area-inset-bottom))]">
                 {SECTION_LINKS.map((item, idx) => (
-                  <a
+                  <Link
                     key={item.id}
                     href={isHome ? `#${item.id}` : `/#${item.id}`}
                     onClick={() => setIsDrawerOpen(false)}
@@ -210,7 +210,7 @@ export const Header = () => {
                     <span className="text-xs tabular-nums text-muted-foreground">
                       0{idx + 1}
                     </span>
-                  </a>
+                  </Link>
                 ))}
 
                 <div className="mt-3 flex flex-col gap-2.5 border-t border-border/80 pt-5">

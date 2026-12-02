@@ -1,6 +1,7 @@
 import { PROFILE, PUBLICATION } from "@/data/cv"
 import { ImageResponse } from "next/og"
 
+export const dynamic = "force-static"
 export const alt = "Do Ly Anh Kiet — AI Engineer Portfolio"
 export const size = {
   width: 1200,

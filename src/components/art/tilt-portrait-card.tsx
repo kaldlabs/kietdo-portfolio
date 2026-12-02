@@ -1,5 +1,6 @@
 "use client"
 
+import { assetPath } from "@/lib/utils"
 import Image from "next/image"
 import { useEffect, useRef } from "react"
 import { LissajousSignature } from "./lissajous-seal"
@@ -69,7 +70,13 @@ export function TiltPortraitCard({ src, alt }: TiltPortraitCardProps) {
         onPointerLeave={onPointerLeave}
         className="relative aspect-[788/1318] w-full overflow-hidden rounded-2xl border border-border bg-muted/40 shadow-xs transition-transform duration-200 ease-out will-change-transform"
       >
-        <Image src={src} alt={alt} fill sizes="160px" className="object-cover" />
+        <Image
+          src={assetPath(src)}
+          alt={alt}
+          fill
+          sizes="160px"
+          className="object-cover"
+        />
         <div
           ref={sheenRef}
           aria-hidden="true"

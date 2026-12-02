@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation"
+import { StaticRedirect } from "@/components/static-redirect"
 
 export default function ExperiencePage() {
-  redirect("/#experience")
+  return <StaticRedirect to="/#experience" label="Experience" />
 }
