@@ -57,6 +57,69 @@ export function ArtworkCover({
         </div>
       )}
 
+      {project.id === "turnip-english" && (
+        <div className="flex h-full w-full items-center justify-center p-4 sm:p-5">
+          <div className="flex h-full w-full flex-col justify-between overflow-hidden rounded-xl border border-border bg-background/95 p-3.5 shadow-xs transition-transform duration-700 ease-out group-hover:scale-[1.02]">
+            <div className="flex items-center justify-between border-b border-border/80 pb-2 text-[10px]">
+              <div className="flex items-center gap-1.5 font-semibold tracking-tight text-foreground">
+                <span className="size-2 rounded-full bg-accent" />
+                <span>LangGraph StateGraph</span>
+              </div>
+              <span className="rounded-full bg-secondary px-2 py-0.5 text-[9px] font-medium text-muted-foreground">
+                Qwen2.5 · BGE-M3
+              </span>
+            </div>
+
+            <div className="grid grid-cols-2 gap-2.5 py-2.5 text-[9px]">
+              <div className="flex flex-col justify-between rounded-lg border border-border/70 bg-muted/35 p-2">
+                <p className="font-semibold uppercase tracking-wider text-accent">
+                  Agent Routing
+                </p>
+                <div className="mt-1.5 space-y-1 text-foreground/85">
+                  <div className="flex items-center justify-between">
+                    <span>Tutor + RAG</span>
+                    <span className="text-accent">Active</span>
+                  </div>
+                  <div className="flex items-center justify-between">
+                    <span>Assessor</span>
+                    <span className="text-muted-foreground">IELTS</span>
+                  </div>
+                  <div className="flex items-center justify-between">
+                    <span>Roleplay</span>
+                    <span className="text-muted-foreground">Coach</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex flex-col justify-between rounded-lg border border-border/70 bg-muted/35 p-2">
+                <p className="font-semibold uppercase tracking-wider text-foreground/75">
+                  Memory + Cache
+                </p>
+                <div className="mt-1.5 space-y-1 tabular-nums text-muted-foreground">
+                  <div className="flex items-center justify-between">
+                    <span>L1 / L2</span>
+                    <span className="text-foreground/85">TTL + SQLite</span>
+                  </div>
+                  <div className="flex items-center justify-between">
+                    <span>L3 RAG</span>
+                    <span className="text-foreground/85">ChromaDB</span>
+                  </div>
+                  <div className="flex items-center justify-between">
+                    <span>Cache</span>
+                    <span className="text-accent">cos ≥ 0.92</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="flex items-center justify-between border-t border-border/80 pt-2 text-[9px] text-muted-foreground">
+              <span>YouTube Course Gen</span>
+              <span>Whisper ASR · FastAPI</span>
+            </div>
+          </div>
+        </div>
+      )}
+
       {project.id === "viejobbert" && (
         <div className="flex h-full w-full items-center justify-center p-4 sm:p-5">
           <div className="flex h-full w-full flex-col justify-between overflow-hidden rounded-xl border border-border bg-background/95 p-3.5 shadow-sm transition-transform duration-700 ease-out group-hover:scale-[1.02]">

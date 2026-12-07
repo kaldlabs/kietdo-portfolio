@@ -140,6 +140,26 @@ export const PROJECTS: ProjectItem[] = [
     links: [{ label: "Visit Ofivi", href: "https://ofivi.com" }],
   },
   {
+    id: "turnip-english",
+    title: "TurnipEnglish — Multi-Agent AI Coach",
+    category: "LLM & Agents",
+    context: "LangGraph · RAG",
+    hrSummary:
+      "Multi-agent English learning platform orchestrating Tutor, Roleplay, Assessor & Planner agents with 3-tier memory and YouTube course generation.",
+    impactMetrics: ["LangGraph Router", "L1–L3 Memory + RAG"],
+    summary:
+      "Full-stack AI language learning system routing prompts through safety guardrails, semantic cache, and zero-shot intent classification across Tutor, Roleplay, Assessor, and Planner agents backed by ChromaDB and faster-whisper.",
+    highlights: [
+      "LangGraph StateGraph orchestrating toxic-bert guardrails, semantic cache (0.92), and DistilBERT MNLI routing",
+      "Three-tier memory architecture: TTL working cache (L1), SQLite episodic history (L2), and ChromaDB + BAAI/bge-m3 semantic RAG (L3)",
+      "Automated YouTube course generator with faster-whisper ASR, FastAPI SSE streaming, and Next.js 16 workspace",
+    ],
+    tech: ["LangGraph", "FastAPI", "ChromaDB", "Ollama", "Next.js"],
+    links: [
+      { label: "GitHub", href: "https://github.com/kaldlabs/TurnipEnglish" },
+    ],
+  },
+  {
     id: "viejobbert",
     title: "VietJobs-37K & VieJobBERT",
     category: "NLP Research",
@@ -198,7 +218,7 @@ export const PROJECTS: ProjectItem[] = [
     links: [
       {
         label: "GitHub",
-        href: "https://github.com/Kyoz004/DeepLearning-BrainTumor-Classifier",
+        href: "https://github.com/kaldlabs/DeepLearning-BrainTumor-Classifier",
       },
       {
         label: "Kaggle",

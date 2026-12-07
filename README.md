@@ -1,40 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Do Ly Anh Kiet (Kiet Do) — AI Engineer Portfolio
 
-## Demo Website
-Visit the live demo at: [https://Kyoz004.github.io/kietdo-portfolio](https://Kyoz004.github.io/kietdo-portfolio)
+Personal portfolio & curated technical showcase of **Do Ly Anh Kiet**, AI Engineer specializing in **LLM agents**, **grounded hybrid RAG**, **degraded-document OCR**, and **multilingual NLP** (*IEEE Access* Q1, 2026).
 
-## Getting Started
+**Live Site:** [https://kaldlabs.github.io/kietdo-portfolio/](https://kaldlabs.github.io/kietdo-portfolio/)
 
-First, run the development server:
+---
+
+## Highlights & Interactive Features
+
+- **Generative Art & Parallax Architecture:** Custom WebGL Fluid Silk shader hero (`FluidSilkCanvas`) with three live palettes, interactive Ink Flow attractor field (`InkFlowCanvas`), cursor ink trail, Lissajous signature seal, and differential parallax layers (`HeroParallaxStage` / `ParallaxLayer`).
+- **Dual Theme System:** Porcelain Daylight (`#FAFAFC`) and Velvet Dark (`#06060A`) powered by `next-themes` and Tailwind CSS v4 design tokens in unified `Plus Jakarta Sans`.
+- **Curated Works Exhibition & Command Palette:** Category-filtered project gallery (`LLM & Agents`, `Vision & OCR`, `NLP Research`, `Infrastructure`), technical inspection drawer with Prev/Next navigation, and `⌘K` Quick Navigation (`CommandPalette`).
+- **Static Export Ready:** Built for zero-cost hosting on GitHub Pages (`output: "export"`, subpath-safe `assetPath`, `force-static` OG image, `.nojekyll`).
+
+---
+
+## Tech Stack
+
+- **Framework:** Next.js 15 (App Router, Static Export), React 19, TypeScript
+- **Styling & Motion:** Tailwind CSS v4, Motion, Vaul Drawer, Tabler Icons
+- **Graphics:** Custom WebGL2 / GLSL fragment shaders, HTML5 2D Canvas, SVG Lissajous curves
+
+---
+
+## Local Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build & Static Export Verification
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npx tsc --noEmit
+npm run lint
+npm run build
+```
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# kietdo_porfolio
+Production static output is generated in `out/` with `basePath: "/kietdo-portfolio"` and can be published to the `gh-pages` branch via `npm run deploy`.
